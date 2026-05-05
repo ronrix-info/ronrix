@@ -1,0 +1,159 @@
+.ronrix-container1 {
+  width: 100%;
+  min-height: 100vh;
+}
+ 
+.ronrix-thq-nexorix-hero-content-elm {
+  height: 297px;
+  padding-top: var(--dl-layout-space-unit);
+}
+ 
+.ronrix-thq-nexorix-logo-icon-elm {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.ronrix-image1 {
+  width: 138px;
+  height: 85px;
+  object-fit: cover;
+}
+ 
+.ronrix-thq-hero-title-elm {
+  width: 320px;
+  height: 83px;
+}
+ 
+.ronrix-thq-hero-subtitle-elm {
+  text-align: center;
+  font-family: """"Nunito"""";
+}
+ 
+.ronrix-thq-nexorix-about-elm {
+  height: 547px;
+}
+ 
+.ronrix-thq-nexorix-about-image-elm {
+  width: 502px;
+  height: 322px;
+}
+ 
+.ronrix-thq-nexorix-services-elm {
+  background: #DFEBFF;
+  border-color: #7e99c9;
+  border-width: 1px;
+}
+ 
+.ronrix-thq-nexorix-contact-elm {
+  background: var(--dl-color-theme-neutral-dark);
+}
+ 
+.ronrix-thq-nexorix-contact-wrapper-elm {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  max-width: 667px;
+  justify-content: center;
+}
+ 
+.ronrix-thq-nexorix-contact-card-elm {
+  width: 100%;
+  height: auto;
+  display: flex;
+  max-width: 620px;
+  background: #DFEBFF;
+  align-items: center;
+  border-color: #738cb5;
+  justify-content: center;
+}
+ 
+.ronrix-thq-nexorix-contact-info-elm {
+  width: 100%;
+  display: flex;
+  max-width: 482px;
+  text-align: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.ronrix-thq-section-title-elm3 {
+  width: 100%;
+  max-width: 473px;
+  align-self: center;
+  text-align: center;
+}
+ 
+.ronrix-image2 {
+  width: 100%;
+  object-fit: cover;
+}
+ 
+.ronrix-container2 {
+  display: none;
+}
+ 
+.ronrix-container3 {
+  display: contents;
+}
+ 
+.ronrix-container4 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.ronrix-icon26 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.ronrix-text6 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+ 
+@media(max-width: 767px) {
+  .ronrix-thq-nexorix-about-elm {
+    height: 855px;
+  }
+  .ronrix-thq-nexorix-about-image-elm {
+    object-position: center top;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .ronrix-thq-nexorix-about-elm {
+    height: 924px;
+  }
+  .ronrix-thq-section-content-elm1 {
+    height: 336px;
+  }
+  .ronrix-thq-nexorix-about-image-elm {
+    width: 365px;
+    height: 299px;
+  }
+  .ronrix-thq-nexorix-contact-card-elm {
+    width: 424px;
+    max-width: 424px;
+  }
+  .ronrix-thq-nexorix-contact-info-elm {
+    width: 303px;
+    max-width: 303px;
+  }
+}

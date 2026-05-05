@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>RONRIX</title>
+    <meta property="og:title" content="RONRIX" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: 0.02em;
+        line-height: 1.6;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="./animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="./teleport-style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="ronrix-container1">
+        <section class="nexorix-hero">
+          <div class="nexorix-hero-media">
+            <video
+              src="public/baner.mp4"
+              loop="true"
+              muted="true"
+              autoplay="true"
+              playsinline="true"
+              class="nexorix-hero-video"
+            ></video>
+            <div class="nexorix-hero-overlay"></div>
+          </div>
+          <div class="ronrix-thq-nexorix-hero-content-elm nexorix-hero-content">
+            <div class="nexorix-logo-container">
+              <div
+                class="ronrix-thq-nexorix-logo-icon-elm nexorix-logo-icon"
+              ></div>
+              <img
+                alt="image"
+                src="public/ronrix_logo_transparent-200h.png"
+                class="ronrix-image1"
+              />
+              <h1 class="ronrix-thq-hero-title-elm hero-title home-hero-title">
+                RONRIX
+              </h1>
+            </div>
+            <p class="ronrix-thq-hero-subtitle-elm hero-subtitle">
+              Twój partner w mądrym wykorzystaniu technologii
+            </p>
+          </div>
+        </section>
+        <section class="ronrix-thq-nexorix-about-elm nexorix-about">
+          <div class="nexorix-about-container">
+            <div class="nexorix-about-text">
+              <h2 class="section-title">O Nas</h2>
+              <p class="section-content ronrix-thq-section-content-elm1">
+                <span>
+                  Posiadamy bogate doświadczenie w małych, średnich i dużych
+                  projektach IT z obszarów: systemów związanych z transportem i
+                  logistyką, systemów e-commerce, systemów wewnętrznych,
+                  systemów dedykowanych, obsługi procesów biznesowych,
+                  rozbudowanych platform składających się z wielu systemów i
+                  narzędzi, stron internetowych, aplikacji internetowych,
+                  aplikacji mobilnych, integracji i innych.
+                </span>
+                <br />
+                <br />
+                <span>
+                  Mamy doświadczenie w rozwoju produktów i realizacji projektów
+                  w różnych technologiach i metodykach. Jesteśmy zwolennikami
+                  współpracy zespołowej, profesjonalnego podejścia, spójności i
+                  użyteczności.
+                </span>
+                <br />
+              </p>
+            </div>
+            <div class="nexorix-about-visual">
+              <img
+                alt="promo image"
+                src="public/image_promo.png"
+                loading="lazy"
+                class="ronrix-thq-nexorix-about-image-elm nexorix-about-image"
+              />
+              <div class="nexorix-about-accent"></div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="services"
+          class="ronrix-thq-nexorix-services-elm nexorix-services"
+        >
+          <div class="nexorix-services-header">
+            <h2 class="section-title">NASZE USŁUGI</h2>
+            <p class="section-subtitle">W czym możemy pomoc Twojej firmie?</p>
+          </div>
+          <div class="nexorix-services-grid">
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m18 16 4-4-4-4M6 8l-4 4l4 4m8.5-12l-5 16"></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">
+                Projektowanie systemów i aplikacji
+              </h3>
+              <p class="section-content">
+                Projektujemy funkcjonalne działanie systemów lub aplikacji,
+                aby zaspokajały potrzeby firmy, w której mają zostać
+                zastosowane.
+              </p>
+            </div>
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="4" y="4" rx="2" width="16" height="16"></rect>
+                  <rect x="8" y="8" rx="1" width="8" height="8"></rect>
+                  <path
+                    d="M12 20v2m0-20v2m5 16v2m0-20v2M2 12h2m-2 5h2M2 7h2m16 5h2m-2 5h2M20 7h2M7 20v2M7 2v2"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">Analiza systemowa</h3>
+              <p class="section-content">
+                Przeprowadzamy kompleksowe analizy systemowe, mające na celu
+                zdefiniowanie wymagań systemowych odnośnie oprogramowania w
+                korelacji z potrzebami i uwarunkowania w danej firmie.
+              </p>
+            </div>
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">Analiza biznesowa</h3>
+              <p class="section-content">
+                Przeprowadzamy analizy biznesowe, mające na celu rozpoznanie
+                potrzeb i wymagań biznesowych.
+              </p>
+            </div>
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M16 5H3m8 7H3m13 7H3m12.5-9.5l5 5m0-5l-5 5"></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">Projektowanie UX</h3>
+              <p class="section-content">
+                Projektujemy jak powinna wyglądać i działać obsługa w
+                interfejsie graficzny na podstawie wiedzy specjalistycznej i
+                badań użyteczności.
+              </p>
+            </div>
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">Doradztwo</h3>
+              <p class="section-content">
+                Doradzamy w doborze i konfiguracji oprogramowania, usług
+                IT, projektowaniu systemów aplikacji, projektowaniu stron www,
+                projektowaniu interfejsów graficznych.
+              </p>
+            </div>
+            <div class="nexorix-service-card">
+              <div class="nexorix-service-icon">
+                <svg
+                  fill="none"
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                </svg>
+              </div>
+              <h3 class="nexorix-service-title">Audyty</h3>
+              <p class="section-content">
+                Przeprowadzamy audyty systemów, aplikacji, stron www itp. pod
+                kątem weryfikacji spełnienia celów i potrzeb, poprawności
+                działania, użyteczności, łatwości obsługi.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="ronrix-thq-nexorix-contact-elm nexorix-contact">
+          <div
+            class="ronrix-thq-nexorix-contact-wrapper-elm nexorix-contact-wrapper"
+          >
+            <div
+              class="ronrix-thq-nexorix-contact-card-elm nexorix-contact-card"
+            >
+              <div
+                class="ronrix-thq-nexorix-contact-info-elm nexorix-contact-info"
+              >
+                <h2 class="ronrix-thq-section-title-elm3 section-title">
+                  Kontakt
+                </h2>
+                <img
+                  src="public/adres-200h.png"
+                  alt="image"
+                  class="ronrix-image2"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+      </div>
+
+    </div>
+  </body>
+</html>
