@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://evergreen-upbeat-coyote-n3yzls.teleporthq.app/sitemap.xml
